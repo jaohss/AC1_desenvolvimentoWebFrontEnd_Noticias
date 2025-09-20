@@ -1,0 +1,84 @@
+/* Container geral */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  /* Cada card de notícia */
+  li.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+  }
+  
+  /* Título da notícia */
+  li.card h1 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #333;
+  }
+  
+  /* Itens da lista dentro do card (autor, data, conteúdo) */
+  li.card > li {
+    margin: 6px 0;
+    color: #555;
+  }
+  
+  /* Botão curtir */
+  button {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Badge para número de curtidas */
+  .curtidas-badge {
+    background-color: #28a745;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+  
+  /* Input do comentário */
+  input {
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  /* Lista de comentários */
+  ul.comentarios-lista {
+    list-style: disc inside;
+    margin-top: 12px;
+    padding-left: 20px;
+    color: #444;
+  }
+  
+  /* Cada comentário */
+  ul.comentarios-lista li {
+    margin-bottom: 6px;
+  }
+  

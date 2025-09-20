@@ -1,0 +1,22 @@
+<ul>
+    @for (item of noticias; track $index){
+        <h1> {{item.titulo}}</h1>
+        <li> {{item.autor}}</li>
+        <li> {{item.dataPublicacao}}</li>
+        <li> {{item.conteudo}}</li>
+
+        
+
+        <button (click)="item.numeroCurtidas = item.numeroCurtidas + 1">Curtir</button>
+        <p>Curtidas: {{ item.numeroCurtidas }}</p>
+
+        <input
+        (keyup.enter)=" item.comentarios.push($event.target.value); $event.target.value = ''; " placeholder="Digite seu comentário">
+        <ul>
+            @for (comentario of item.comentarios; track $index) {
+              <li>{{ comentario }}</li>
+            }
+          </ul>
+    }
+</ul> 
+
